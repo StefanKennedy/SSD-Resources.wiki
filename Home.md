@@ -6,16 +6,6 @@ every feature
 
 ==================================================================================
 
-### Renting Therapy
-
-External suitably qualified personnel can rent the yoga studio and fitness suite for
-private classes and specialist health and fitness activities. The four therapy rooms
-are rented on a full time basis for private therapists to run their businesses. These
-are currently used by a beauty therapist, a holistic complementary therapist, a
-chiropodist and an osteopath.
-
-==================================================================================
-
 ### Scheduling Staff
 
 A range of personnel has been employed to operate the business. There are four
@@ -74,6 +64,9 @@ at classes over a period of time
 
 ### Renting Suites
 
+External suitably qualified personnel can rent the yoga studio and fitness suite for
+private classes and specialist health and fitness activities.
+
 Since the yoga and fitness suites were only being used internally for two one hour
 time slots on mornings, afternoon and evenings and not every day, there was
 considerable spare capacity in the resources. This afforded James and Mark the
@@ -92,6 +85,10 @@ participants may pay for each session attended.
 ==================================================================================
 
 ### Renting Therapy
+
+The four therapy rooms are rented on a full time basis for private therapists to 
+run their businesses. These are currently used by a beauty therapist, a holistic 
+complementary therapist, a chiropodist and an osteopath.
 
 The four therapy suites are rented for either six months or twelve months. This is
 less problematic and three of the original occupants continue to conduct their
