@@ -1,6 +1,6 @@
 ###  *Note*
 
-Since a Central Payment is suggested, there could be one form instaniated any time
+Since a Central Payment is suggested, there could be one form instantiated any time
 payment is to be made. This could reduce the need to recreate payment forms for 
 every feature
 
